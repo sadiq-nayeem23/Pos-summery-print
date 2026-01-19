@@ -1,0 +1,7 @@
+{
+  "name": "POS Summary Print",
+  "description": "Generate and format concise summaries specifically designed for 80mm thermal POS printers with a professional receipt-style layout.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
